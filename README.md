@@ -86,14 +86,9 @@ pip install -r requirements.txt
 cp .env.example .env   # then paste your GEMINI_API_KEY
 ```
 
-Get a free Gemini API key at **[aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)** — no billing required.
+Get a free Gemini API key at **[aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)** 
 
-Your `.env` should look like:
-```env
-GEMINI_API_KEY=AIzaSy...
-```
 
----
 
 ## Usage
 
